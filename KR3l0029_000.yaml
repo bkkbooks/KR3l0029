@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR3l0029/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書子部十二
+  hash: sha256:b91c7627c34399fce720371900e7def4c0469982b792a8bd4a0a78b88d470d59
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR3l0029_WYG_000-1a, image: WYG1036/WYG1036-0275a.png}
+body:
+  text: 儒林公議小說家類一雜事之屬提要臣等謹案儒林公議一卷宋田况撰况字元均其先京兆人徙居新都况舉進士又舉賢良方正為太常丞辟陕西經略判官入為右正言厯帥秦蜀擢樞密使以觀文殿學士提舉景靈宫卒事跡具宋史本傳所著有奏議三十卷久佚不傳是編乃記建隆以迄慶厯朝廷政事及士大夫行履得失甚詳五代十國時事亦間附一二條蓋雜録而成故前後多未詮次其中議論亦有沿世俗之見隨聲附和不能悉當于正理者而大致尚屬公平其紀入閣會議諸條明晰掌故皆足為讀史者參稽互證之助東都事略稱况嘗作好名朋黨二論極以為戒而是編內於范仲淹歐陽修諸條亦拳拳致意于黨禍之所自起其識見正大尤為不易幾及至况曾為夏竦幕僚好水川之役况上疏極論之竦不出師蓋用况之䇿故書中於竦多恕詞而於竦所惡之富弼諸人仍極口揄揚絶無黨同伐異之見亦可以見其直道也乾隆四十六年十一月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:3100778def76c14525be692a1b48c3ac88451f1db6614be69c102e1e3e31ba34
+metadata:
+  title: 儒林公議
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 23:37:42.272431'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR3l0029/KR3l0029_000.txt
+hash: sha256:0ffdc53567653cdbf564e6f1f4812b1a6e2a06d99afa96c61c8a9aca67f04775
