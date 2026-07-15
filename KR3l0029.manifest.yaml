@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3l0029/v1
 canonical_location: https://kanripo.org/bkk/KR3l0029/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 儒林公議
   date: '2015-08-24 23:37:42.272431'
@@ -20,11 +20,11 @@ editions:
   label: 【四庫全書・文淵閣】
 assets:
   parts:
-  - {seq: 0, filename: KR3l0029_000.yaml, hash: 'sha256:d729e54c26bb300d6a645014f436fa23dddf4a8aabd36cbe6dcd9435b90adc04'}
-  - {seq: 1, filename: KR3l0029_001.yaml, hash: 'sha256:f526a106b252259c8ad2d6c1ee27d1af107d0cc7844fe9d3b66d8bbd4ce9bb39'}
+  - {seq: 0, filename: KR3l0029_000.yaml, hash: 'sha256:7ffcb7812df9a85531d69ac3b850cf79634fd611143c6998eccd456ba267baf0'}
+  - {seq: 1, filename: KR3l0029_001.yaml, hash: 'sha256:c2b64750de85a07aa0075aeaf1ac8c82ec8a22d821297d12be22839524c9ff9c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0029_000.markers.yaml, hash: 'sha256:34c7b21a9176fc797932c8e3c7af75f3db5b1336cc7fe8e4e360402e917e50b3'}
-  - {seq: 1, role: markers, filename: assets/KR3l0029_001.markers.yaml, hash: 'sha256:f551b7bcb0bb70ddd5e8d2b70ac106c2c00ad9edd0efab43be6b0341777dca48'}
+  - {seq: 0, role: markers, filename: assets/KR3l0029_000.markers.yaml, hash: 'sha256:6fd2c6a36e5c961c3d7750f1da8dd9bdf1bc3ed01a81cb2f44b776ee3fb83e97'}
+  - {seq: 1, role: markers, filename: assets/KR3l0029_001.markers.yaml, hash: 'sha256:6fee621e4b6b7343772863b6057195742ba7949520535311860443ab9a8b80f4'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,4 +46,7 @@ table_of_contents:
   label: 儒林公議
   type: section
   level: 1
-hash: sha256:faae394910b4303e76ee98c8779f54327c4996cadb9c099be0c1c29f01792c2d
+hash: sha256:fbc3fba22694e17696c9562349ca239a015f3aebb12386c6853ce355edf5427d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
