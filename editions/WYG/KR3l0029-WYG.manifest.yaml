@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR3l0029_000-WYG.yaml, hash: 'sha256:c4e48d594bfe7c2f4090647b06a8893af278d7da8129730d0e9a00c54106fdef'}
   - {seq: 1, filename: KR3l0029_001-WYG.yaml, hash: 'sha256:c0d1b3a907bd19a9d31ca392e13e6b4e0717997c244a48718b56ddf32fb2ed58'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3l0029_000-WYG.markers.yaml, hash: 'sha256:b1fac3aa7c64baa3023f469ab780cade6f4084b4a9ebb1afe79a5333ebecc20e'}
-  - {seq: 1, role: markers, filename: assets/KR3l0029_001-WYG.markers.yaml, hash: 'sha256:127fe81d67b59bdbec7e487c991855cd72496c4a237315ac1ad3f6ebd8f41c69'}
+  - {seq: 0, role: markers, filename: assets/KR3l0029_000-WYG.markers.yaml, hash: 'sha256:d7111ab3622a1e62b6fb03626d1011612aba922f20c83b947ba8056fe487ec3c'}
+  - {seq: 1, role: markers, filename: assets/KR3l0029_001-WYG.markers.yaml, hash: 'sha256:6d47e475cf9aee892a96722e8d4535b5ac10919851a5d8075bbc42232ebfcefa'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 儒林公議
   type: section
   level: 1
-hash: sha256:1197becb8984a851ce96e5a581b0bfd08db7484f1ada12a1e74bc9142ad5505b
+hash: sha256:40d853ed4bdaa8e2b5ca72acc2dec26d441db0cd66a46c05689cd3dcaa3ba6d4
